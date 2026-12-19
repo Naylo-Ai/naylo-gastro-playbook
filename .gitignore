@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+
+# Lokale Notizen und Geheimnisse
+.env
+.env.*
+*.local.md
