@@ -42,7 +42,7 @@ Das Naylo Gastro Playbook ist eine offene Sammlung von Prompts, Anleitungen und 
 > - **172** Lieferantenrechnungen automatisch ausgelesen, **2.002** Positionen
 > - **601** Bot-Antworten für zusammen **18,86 USD**
 > - **11** Temperaturfühler, über **360.000** Messwerte (HACCP)
-<!-- TODO: [X] Stunden pro Woche gespart – Wert eintragen, dann als Zeile in die Box oben übernehmen -->
+> - **24** Stunden pro Woche gespart
 
 → [Ganze Case Study lesen](05-case-study-vierzehn/README.md)
 

@@ -17,8 +17,7 @@ Restaurant, Café und Bar in Lörrach. Hier wird alles aus diesem Playbook im la
 | Einkauf | **172** Lieferantenrechnungen automatisch ausgelesen, **2.002** Positionen |
 | Bots | **601** Bot-Antworten für zusammen **18,86 USD** |
 | HACCP | **11** Temperaturfühler, über **360.000** Messwerte |
-
-<!-- TODO: [X] Stunden pro Woche gespart – Wert von Patric eintragen, dann sichtbar machen -->
+| Zeit | **24** Stunden pro Woche gespart |
 
 ## Was dahinter steckt
 
