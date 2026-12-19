@@ -25,7 +25,7 @@ Das Naylo Gastro Playbook ist eine offene Sammlung von Prompts, Anleitungen und 
 |---|---|
 | [00 · Start](00-start/README.md) | Claude einrichten: Konto, Abo, Projekte, Datenschutz |
 | [01 · Lernpfad](01-lernpfad/README.md) | 5 Stufen vom ersten Prompt zur Automatisierung, plus 14-Tage-Plan |
-| [02 · Prompts](02-prompts/README.md) | Fertige Prompts für den Restaurant-Alltag |
+| [02 · Prompts](02-prompts/README.md) | Fertige Prompts für den Restaurant-Alltag, jeder auch als [Seite mit Kopier-Knopf](https://naylo.ai/de/playbook#prompts) |
 | [03 · Skills](03-skills/README.md) | Was Skills sind und wie du sie bekommst |
 | [05 · Case Study Vierzehn](05-case-study-vierzehn/README.md) | Was KI im Restaurant Vierzehn leistet, in Zahlen |
 | [06 · Leitplanken](06-leitplanken/README.md) | Was KI nicht allein entscheiden darf, Datenschutz, EU AI Act |
